@@ -1,0 +1,32 @@
+discourse_cleantalk:
+  cleantalk_enabled:
+    default: false
+  cleantalk_auth_key:
+    default: ""
+    secret: true
+  cleantalk_check_posts:
+    default: true
+  cleantalk_check_registrations:
+    default: true
+  cleantalk_spam_post_action:
+    default: "queue_for_review"
+    type: enum
+    choices:
+      - queue_for_review
+      - reject
+  cleantalk_spam_user_action:
+    default: "queue_for_review"
+    type: enum
+    choices:
+      - queue_for_review
+      - silence
+  cleantalk_skip_groups:
+    default: "11"
+    type: group_list
+    allow_any: false
+    refresh: true
+  cleantalk_request_timeout:
+    default: 5
+    min: 1
+    max: 30
+    hidden: true
