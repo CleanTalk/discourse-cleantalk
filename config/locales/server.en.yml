@@ -1,0 +1,17 @@
+en:
+  site_settings:
+    cleantalk_enabled: "Check new registrations and new posts with CleanTalk Anti-Spam."
+    cleantalk_auth_key: "CleanTalk access key. Get it at https://cleantalk.org/my after registering your forum domain."
+    cleantalk_check_posts: "Check new topics and replies with CleanTalk."
+    cleantalk_check_registrations: "Check new user registrations with CleanTalk."
+    cleantalk_spam_post_action: "What to do with a post CleanTalk marks as spam: hold it in the review queue or reject it with an error message."
+    cleantalk_spam_user_action: "What to do with a registration CleanTalk marks as spam: add the user to the review queue, or also silence the user until staff decides."
+    cleantalk_skip_groups: "Members of these groups are never checked by CleanTalk."
+    cleantalk_request_timeout: "Timeout in seconds for requests to the CleanTalk API. On timeout or error the content is allowed."
+  cleantalk:
+    post_rejected: "Your post was blocked by the anti-spam filter. %{reason}"
+    user_silenced: "Registration flagged by CleanTalk Anti-Spam. %{reason}"
+  reviewables:
+    reasons:
+      cleantalk_spam: "CleanTalk Anti-Spam marked this post as spam."
+      cleantalk_spam_user: "CleanTalk Anti-Spam marked this registration as spam."
