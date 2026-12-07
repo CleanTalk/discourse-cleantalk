@@ -2,6 +2,7 @@
 
 # name: discourse-cleantalk
 # about: Stops spam registrations and posts with CleanTalk Anti-Spam. No CAPTCHA for real users.
+# meta_topic_id: 419386
 # version: 0.1.0
 # authors: CleanTalk
 # url: https://github.com/CleanTalk/discourse-cleantalk
