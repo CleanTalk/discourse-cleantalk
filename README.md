@@ -7,6 +7,8 @@ Discourse plugin for [CleanTalk Anti-Spam](https://cleantalk.org/antispam). It c
 - **Fail-open**: if the CleanTalk API is unreachable, the content is allowed and a warning is logged. Your forum never goes down because of the filter.
 - Staff and members of trusted groups (trust level 1 and above by default) are never checked.
 
+Plugin topic on Discourse Meta: [CleanTalk Anti-Spam: stop spam registrations and posts without CAPTCHA](https://meta.discourse.org/t/cleantalk-anti-spam-stop-spam-registrations-and-posts-without-captcha/419386). Install guide: [cleantalk.org/help/install-discourse](https://cleantalk.org/help/install-discourse).
+
 ## Requirements
 
 - Discourse 2.7 or newer (tested against the current `main` branch in CI).
