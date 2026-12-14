@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 - 2026-12-14
+
+- Default API timeout raised from 5 to 15 seconds and the `cleantalk_request_timeout` setting is now visible. Checking a post that contains links takes the CleanTalk API 2-11 seconds, so with 5 seconds spam posts were allowed (fail-open).
+- Added the admin settings category name (fixes "Translation missing: admin_js.admin.site_settings.categories.discourse_cleantalk").
+
 ## 0.1.0 - 2026-12-04
 
 - First release.
