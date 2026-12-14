@@ -26,7 +26,6 @@ discourse_cleantalk:
     allow_any: false
     refresh: true
   cleantalk_request_timeout:
-    default: 5
-    min: 1
+    default: 15
+    min: 3
     max: 30
-    hidden: true
