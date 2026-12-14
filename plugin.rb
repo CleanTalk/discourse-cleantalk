@@ -3,7 +3,7 @@
 # name: discourse-cleantalk
 # about: Stops spam registrations and posts with CleanTalk Anti-Spam. No CAPTCHA for real users.
 # meta_topic_id: 419386
-# version: 0.1.0
+# version: 0.1.1
 # authors: CleanTalk
 # url: https://github.com/CleanTalk/discourse-cleantalk
 # required_version: 2.7.0
@@ -12,7 +12,7 @@ enabled_site_setting :cleantalk_enabled
 
 module ::DiscourseCleantalk
   PLUGIN_NAME = "discourse-cleantalk"
-  VERSION = "0.1.0"
+  VERSION = "0.1.1"
 end
 
 require_relative "lib/discourse_cleantalk/client"
